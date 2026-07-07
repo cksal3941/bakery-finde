@@ -1,0 +1,26 @@
+@font-face {
+  font-family: 'SandollSamlipHobbangBasic';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/noonfonts-20-12@1.0/SDSamliphopangche_Basic.woff') format('woff');
+  font-weight: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'SchoolSafetyRoundedSmile';
+  src: url('https://cdn.jsdelivr.net/gh/projectnoonnu/2408-5@1.0/HakgyoansimDunggeunmisoTTF-R.woff2') format('woff2');
+  font-weight: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'SchoolSafetyRoundedSmile', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fdf6ec;
+  color: #333;
+  min-height: 100vh;
+}
